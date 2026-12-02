@@ -1,6 +1,6 @@
 {
   "mode": "telemetry",
-  "generatedAt": "2026-11-29T07:03:43",
+  "generatedAt": "2026-12-02T07:03:40",
   "counts": {
     "applied": 31,
     "captcha": 9,
@@ -22,7 +22,7 @@
       "name": "LinkedIn (Apify actor)",
       "glyph": "in",
       "color": "#0A66C2",
-      "synced": "74d ago",
+      "synced": "77d ago",
       "health": "working"
     },
     {
@@ -30,7 +30,7 @@
       "name": "Indeed CA (Apify actor)",
       "glyph": "i",
       "color": "#2557A7",
-      "synced": "74d ago",
+      "synced": "77d ago",
       "health": "working"
     },
     {
@@ -38,7 +38,7 @@
       "name": "Wellfound (direct scrape)",
       "glyph": "W",
       "color": "#0F1728",
-      "synced": "70d ago",
+      "synced": "73d ago",
       "health": "working"
     },
     {
@@ -46,7 +46,7 @@
       "name": "Greenhouse boards (public API)",
       "glyph": "G",
       "color": "#23A47F",
-      "synced": "70d ago",
+      "synced": "73d ago",
       "health": "working"
     },
     {
@@ -54,7 +54,7 @@
       "name": "Lever boards (public API)",
       "glyph": "L",
       "color": "#5A6ACF",
-      "synced": "70d ago",
+      "synced": "73d ago",
       "health": "working"
     },
     {
@@ -103,8 +103,8 @@
       }
     ],
     "scheduledTime": "8:00 AM daily",
-    "lastLogDate": "2026-11-29",
-    "daysSinceApplied": 98,
+    "lastLogDate": "2026-12-02",
+    "daysSinceApplied": 101,
     "stalled": true,
     "bots": [
       {
@@ -163,27 +163,6 @@
   },
   "history": {
     "days": [
-      {
-        "date": "2026-09-01",
-        "verdict": "norun",
-        "exit": null,
-        "minutes": null,
-        "bytes": 0
-      },
-      {
-        "date": "2026-09-02",
-        "verdict": "clean",
-        "exit": 0,
-        "minutes": 40.1,
-        "bytes": 23186
-      },
-      {
-        "date": "2026-09-03",
-        "verdict": "clean",
-        "exit": 0,
-        "minutes": 81.4,
-        "bytes": 10360
-      },
       {
         "date": "2026-09-04",
         "verdict": "clean",
@@ -791,17 +770,38 @@
         "verdict": "errors",
         "exit": 1,
         "minutes": 3.5,
-        "bytes": 2086
+        "bytes": 2223
+      },
+      {
+        "date": "2026-11-30",
+        "verdict": "partial",
+        "exit": null,
+        "minutes": null,
+        "bytes": 802
+      },
+      {
+        "date": "2026-12-01",
+        "verdict": "partial",
+        "exit": null,
+        "minutes": null,
+        "bytes": 1233
+      },
+      {
+        "date": "2026-12-02",
+        "verdict": "errors",
+        "exit": 1,
+        "minutes": 3.5,
+        "bytes": 2170
       }
     ],
     "firstRun": "2026-07-04",
-    "lastRun": "2026-11-29",
-    "ranCount": 78,
-    "workedCount": 27,
+    "lastRun": "2026-12-02",
+    "ranCount": 79,
+    "workedCount": 25,
     "windowDays": 90,
-    "cleanRate": 34.6,
-    "medianMinutes": 13.1,
-    "longestRunMinutes": 81.4,
+    "cleanRate": 31.6,
+    "medianMinutes": 12.4,
+    "longestRunMinutes": 30.5,
     "streak": 0,
     "noopThresholdMinutes": 2.0
   },
