@@ -1,6 +1,6 @@
 {
   "mode": "telemetry",
-  "generatedAt": "2026-12-12T07:07:38",
+  "generatedAt": "2026-12-13T07:05:04",
   "counts": {
     "applied": 31,
     "captcha": 9,
@@ -22,7 +22,7 @@
       "name": "LinkedIn (Apify actor)",
       "glyph": "in",
       "color": "#0A66C2",
-      "synced": "87d ago",
+      "synced": "88d ago",
       "health": "working"
     },
     {
@@ -30,7 +30,7 @@
       "name": "Indeed CA (Apify actor)",
       "glyph": "i",
       "color": "#2557A7",
-      "synced": "87d ago",
+      "synced": "88d ago",
       "health": "working"
     },
     {
@@ -38,7 +38,7 @@
       "name": "Wellfound (direct scrape)",
       "glyph": "W",
       "color": "#0F1728",
-      "synced": "83d ago",
+      "synced": "84d ago",
       "health": "working"
     },
     {
@@ -46,7 +46,7 @@
       "name": "Greenhouse boards (public API)",
       "glyph": "G",
       "color": "#23A47F",
-      "synced": "83d ago",
+      "synced": "84d ago",
       "health": "working"
     },
     {
@@ -54,7 +54,7 @@
       "name": "Lever boards (public API)",
       "glyph": "L",
       "color": "#5A6ACF",
-      "synced": "83d ago",
+      "synced": "84d ago",
       "health": "working"
     },
     {
@@ -103,8 +103,8 @@
       }
     ],
     "scheduledTime": "8:00 AM daily",
-    "lastLogDate": "2026-12-12",
-    "daysSinceApplied": 111,
+    "lastLogDate": "2026-12-13",
+    "daysSinceApplied": 112,
     "stalled": true,
     "bots": [
       {
@@ -163,13 +163,6 @@
   },
   "history": {
     "days": [
-      {
-        "date": "2026-09-14",
-        "verdict": "partial",
-        "exit": null,
-        "minutes": null,
-        "bytes": 802
-      },
       {
         "date": "2026-09-15",
         "verdict": "errors",
@@ -791,18 +784,25 @@
         "verdict": "clean",
         "exit": 0,
         "minutes": 7.2,
-        "bytes": 13584
+        "bytes": 13721
+      },
+      {
+        "date": "2026-12-13",
+        "verdict": "clean",
+        "exit": 0,
+        "minutes": 4.6,
+        "bytes": 13400
       }
     ],
     "firstRun": "2026-07-04",
-    "lastRun": "2026-12-12",
+    "lastRun": "2026-12-13",
     "ranCount": 79,
-    "workedCount": 30,
+    "workedCount": 31,
     "windowDays": 90,
-    "cleanRate": 38.0,
-    "medianMinutes": 9.5,
+    "cleanRate": 39.2,
+    "medianMinutes": 9.3,
     "longestRunMinutes": 25.1,
-    "streak": 6,
+    "streak": 7,
     "noopThresholdMinutes": 2.0
   },
   "note": "Telemetry only. Company names, roles, salaries and documents are removed before publishing. See the repo README for how the pipeline works."
